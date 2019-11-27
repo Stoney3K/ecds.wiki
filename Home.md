@@ -1,0 +1,3 @@
+# The Extensible Cockpit Display System (ECDS)
+## Summary
+The ECDS project is intended to provide a modular, scalable means of creating cockpit displays for flight simulation use. It is aimed primarily at home flight simulator users and cockpit builders, and it should be easy to install and run while still maintaining a large degree of flexibilty to install new display types, layouts or simulation of flight systems.
