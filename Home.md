@@ -8,8 +8,10 @@ The project is released under the MIT license for anyone to modify and extend.
 
 ## Getting started
 [[Installation]]
+
 [[Configuration]]
 
 ## Developer documentation
 [[Classes]]
+
 [[Messaging bus]]
